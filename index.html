@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h1>My Image Gallery</h1>
+        
+        <div class="image-grid">
+            <div class="image-item"><img src="https://picsum.photos/seed/gallery1/600/400" alt="forest"></div>
+            <div class="image-item"><img src="https://picsum.photos/seed/gallery2/600/400" alt="bridge"></div>
+            <div class="image-item"><img src="https://picsum.photos/seed/gallery3/600/400" alt="machine"></div>
+            <div class="image-item"><img src="https://picsum.photos/seed/gallery4/600/400" alt="bar counter"></div>
+            <div class="image-item"><img src="https://picsum.photos/seed/gallery5/600/400" alt="mountain and ocean"></div>
+            <div class="image-item"><img src="https://picsum.photos/seed/gallery6/600/400" alt="clouds"></div>
+        </div>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
